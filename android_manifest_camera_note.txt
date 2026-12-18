@@ -1,0 +1,2 @@
+Nota de Android:
+El plugin image_picker utiliza los mecanismos del sistema para abrir la cámara. Antes de compilar/publicar, comprobar los permisos y configuración de Android que indique la versión instalada del plugin. No se han generado aquí los archivos nativos completos de un proyecto Flutter; ejecutar `flutter create .` desde esta carpeta para generar la estructura Android/iOS estándar.
